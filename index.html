@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE 1 -->
+    <section class="page page1 active" id="page1">
+
+        <div class="emoji">🖤</div>
+
+        <h1>Happy Birthday!</h1>
+
+        <h2>To My Favourite Sandakozhi 😂❤️</h2>
+
+        <p>
+            Oru simple Instagram conversation-la start aana friendship,
+            ippo ivlo strong bond-ah maariduchu. 🫶
+        </p>
+
+        <button onclick="showPage('page2')">
+            Start the Surprise 🎁
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+    <section class="page page2" id="page2">
+
+        <div class="emoji">👀</div>
+
+        <h1>One Important Question...</h1>
+
+        <p class="question">
+            Do you like me as your best friend? ❤️
+        </p>
+
+        <div class="options">
+
+            <label>
+                <input type="radio" name="answer" value="yes">
+                YES ❤️
+            </label>
+
+            <label>
+                <input type="radio" name="answer" value="yes">
+                YES 😂❤️
+            </label>
+
+        </div>
+
+        <p class="hint">
+            Don't think too much... both answers are correct! 😂
+        </p>
+
+        <button onclick="checkAnswer()">
+            Confirm My Answer 💌
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 3 -->
+    <section class="page page3" id="page3">
+
+        <h1>Our Memories 📸</h1>
+
+        <p>
+            Some moments that will always be special ❤️
+        </p>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="im1.jpeg" alt="Memory 1">
+                <p>Our Moment ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="im2.jpeg" alt="Memory 2">
+                <p>Just Us 😂</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="im3.jpeg" alt="Memory 3">
+                <p>Good Times 🫶</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="im4.jpeg" alt="Memory 4">
+                <p>Another Memory ❤️</p>
+            </div>
+
+        </div>
+
+        <button onclick="showPage('page4')">
+            One Last Surprise 💌
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4 -->
+    <section class="page page4" id="page4">
+
+        <div class="emoji">🥹❤️</div>
+
+        <h1>For You...</h1>
+
+        <div class="letter">
+
+            <p>
+                Instagram-la oru simple conversation-ah start pannadhu,
+                eppo ivlo strong bond-ah maaruchu nu theriyala.
+                From <b>Sotta, Yernethi, Panjumittai Manda,
+                Mandayaa, Bazhh, Bhai</b> 😂
+                to all our random talks and silly moments —
+                namma friendship-ku oru thani language irukku.
+            </p>
+
+            <p>
+                Nee <b>caring, hardworking, positive-minded</b>,
+                konjam arrogant, romba stubborn,
+                and konjam sandakozhi 😭😂.
+                But unnakulla irukkura nalla qualities romba neraya.
+            </p>
+
+            <p>
+                Namma handshakes, veliya pona moments,
+                neraya time together spend pannadhu...
+                ellamey enakku special. ❤️
+            </p>
+
+            <p>
+                Especially, nee enna un veetukku kootitu poi,
+                un family-ku intro kuduthadhu...
+                simple moment-ah irundhaalum,
+                enakku romba special. 🥹❤️
+            </p>
+
+            <p>
+                Oru thing mattum eppavume remember panniko —
+                <b>un kovam konjam kammi pannu.</b>
+                Unnakulla irukkura nalla qualities-ah
+                un kovam hide panna vidaatha.
+            </p>
+
+            <p>
+                Never beg for anyone's presence or attention.
+                <b>Un worth-a eppavume compromise pannaatha.</b>
+                At the same time, yaarayum unta beg panna vaikathada. ❤️
+            </p>
+
+        </div>
+
+        <h2>Happy Birthday, Idiot! 🎂❤️</h2>
+
+        <p>
+            Stay hardworking. Stay positive.
+            Stay caring.
+        </p>
+
+        <p class="last">
+            Just konjam kovam kammi! 😂❤️
+        </p>
+
+    </section>
+
+
+    <script>
+
+        function showPage(pageId) {
+
+            const pages = document.querySelectorAll(".page");
+
+            pages.forEach(function(page) {
+                page.classList.remove("active");
+            });
+
+            document.getElementById(pageId).classList.add("active");
+        }
+
+
+        function checkAnswer() {
+
+            const answers = document.getElementsByName("answer");
+
+            let selected = false;
+
+            for (let i = 0; i < answers.length; i++) {
+
+                if (answers[i].checked) {
+                    selected = true;
+                    break;
+                }
+            }
+
+            if (selected) {
+
+                alert("I knew you would choose YES! 😂❤️");
+
+                showPage("page3");
+
+            } else {
+
+                alert("Choose YES first! 😂❤️");
+
+            }
+        }
+
+    </script>
+
+</body>
+</html>
